@@ -8,8 +8,8 @@ export default function Cabecalho({ quantidade, aoAbrirCarrinho }) {
       </div>
       <header className="cabecalho">
         <a className="marca" href="/" aria-label="Órbita início">
-          <span className="simbolo">◉</span> órbita
-          <span className="marca-pequena">tecnologia para o seu espaço</span>
+          <span className="simbolo">◉</span> Pet Lovers
+          <span className="marca-pequena">Tudo para seu melhor amigo</span>
         </a>
         <nav aria-label="Navegação principal">
           <a href="#catalogo">Explorar produtos</a>

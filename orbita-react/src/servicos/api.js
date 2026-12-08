@@ -1,5 +1,5 @@
 const enderecoApi = (import.meta.env.VITE_ENDERECO_API
-    ?? 'http://localhost/orbita-api').replace(/\/$/, '');
+    ?? 'http://localhost:8080/loja.virtual/backend/').replace(/\/$/, '');
  
 async function requisitar(caminho, opcoes = {}) {
     let resposta;

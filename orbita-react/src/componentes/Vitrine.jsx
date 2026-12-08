@@ -27,11 +27,9 @@ export default function Vitrine({
             <span /> CURADORIA PARA O DIA A DIA
           </p>
           <h1>
-            Seu espaço.
+            O universo dos Pets
             <br />
-            Sua próxima
-            <br />
-            <em>boa ideia.</em>
+            <em>começa aqui.</em>
           </h1>
           <p>
             Tecnologia que acompanha o seu ritmo.
